@@ -1,0 +1,4 @@
+# Ficheros generados al compilar y al jugar
+*.class
+puntuaciones.txt
+notas.txt
